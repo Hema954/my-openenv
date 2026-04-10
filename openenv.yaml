@@ -1,0 +1,12 @@
+name: my_env
+description: Email classification environment
+
+actions:
+  - name: reply
+    type: string
+
+observations:
+  - name: email
+    type: string
+  - name: expected_intent
+    type: string
